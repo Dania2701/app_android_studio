@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "702656907861",
+    "project_id": "iotinacap-de1ec",
+    "storage_bucket": "iotinacap-de1ec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:702656907861:android:1bb058bb833232248a62dc",
+        "android_client_info": {
+          "package_name": "com.example.loginapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCintEcc65B-E8SLCYW0Ps0R0CKsm6jFZ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
